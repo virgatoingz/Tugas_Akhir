@@ -1,0 +1,103 @@
+{
+  "audit_summary": {
+    "total_rows_csv": 2400,
+    "valid_images": 2400,
+    "corrupt_or_missing_images": 0,
+    "label_counts": {
+      "Real": 1200,
+      "Fake": 1200
+    },
+    "subset_counts": {
+      "real": 1200,
+      "fake_make": 600,
+      "fake_find": 600
+    },
+    "phash_threshold": 4,
+    "md5_exact_pairs_same_label": 5,
+    "md5_exact_pairs_cross_label": 0,
+    "phash_near_pairs_same_label": 23,
+    "phash_near_pairs_cross_label": 2,
+    "unique_same_label_groups": 2372,
+    "same_label_duplicate_samples": 28,
+    "width_min_median_max": [
+      445,
+      450,
+      450
+    ],
+    "height_min_median_max": [
+      300,
+      562,
+      805
+    ]
+  },
+  "split_summary": {
+    "split_method": "StratifiedGroupKFold (group-aware anti-leakage)",
+    "seed": 42,
+    "development_count": 1921,
+    "holdout_test_count": 479,
+    "dev_vs_test_group_overlap": 0,
+    "cross_fold_group_overlap": 0,
+    "split_by_subset": {
+      "fake_find": {
+        "development": 482,
+        "holdout_test": 118
+      },
+      "fake_make": {
+        "development": 478,
+        "holdout_test": 122
+      },
+      "real": {
+        "development": 961,
+        "holdout_test": 239
+      }
+    },
+    "fold_by_subset": {
+      "fake_find": {
+        "1": 95,
+        "2": 102,
+        "3": 93,
+        "4": 94,
+        "5": 98
+      },
+      "fake_make": {
+        "1": 95,
+        "2": 94,
+        "3": 98,
+        "4": 97,
+        "5": 94
+      },
+      "real": {
+        "1": 194,
+        "2": 194,
+        "3": 192,
+        "4": 191,
+        "5": 190
+      }
+    }
+  },
+  "ocr_summary": {
+    "total_processed": 2400,
+    "ocr_empty_count": 0,
+    "ocr_failure_rate": 0.0,
+    "ocr_failure_rate_by_split": {
+      "development": 0.0,
+      "holdout_test": 0.0
+    },
+    "ocr_failure_rate_by_subset": {
+      "fake_find": 0.0,
+      "fake_make": 0.0,
+      "real": 0.0
+    },
+    "ocr_short_text_lt5_words_count": 0,
+    "word_count_stats": {
+      "mean": 18.64,
+      "std": 6.81,
+      "median": 17.0,
+      "p90": 27.0,
+      "p95": 30.0,
+      "max": 113
+    },
+    "mean_ocr_confidence": 0.6884,
+    "avg_ocr_time_sec_per_image": 0.1879
+  }
+}
