@@ -1,0 +1,43 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Jupyter & Colab checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Large datasets, archives, model weights, and Optuna DBs (stored in Google Drive)
+Dataset/
+dataset/
+dataset_raw/
+*.rar
+*.zip
+*.tar
+*.tar.gz
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.model
+*.db
+*.sqlite
+*.sqlite3
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+.env

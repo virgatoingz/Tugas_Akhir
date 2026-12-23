@@ -1,0 +1,25 @@
+# Core Deep Learning & Multimodal Backbones
+# (Di Google Colab, torch & torchvision CUDA sudah terinstal bawaan)
+timm>=1.0.9
+transformers>=4.44.0
+accelerate>=0.34.0
+gensim>=4.3.3
+
+# OCR & Image Audit
+easyocr>=1.7.1
+Pillow>=10.0.0
+ImageHash>=4.3.1
+
+# Hyperparameter Tuning, Metrics & Statistical Analysis
+optuna>=3.6.1
+scikit-learn>=1.4.2
+scipy>=1.13.0
+statsmodels>=0.14.2
+pandas>=2.2.0
+numpy>=1.26.4,<2.0.0
+matplotlib>=3.8.4
+seaborn>=0.13.2
+tqdm>=4.66.4
+
+# Demo Prototype (untuk Tahap 6)
+streamlit>=1.37.0
