@@ -71,5 +71,55 @@
     "n_total_trials": 15,
     "n_complete": 8,
     "n_pruned": 7
+  },
+  "stage3a_multimodal_indobert": {
+    "stage_name": "stage3a_multimodal_indobert",
+    "mode": "multimodal_indobert",
+    "best_trial_number": 3,
+    "best_val_f1": 0.806283,
+    "best_params": {
+      "fusion_type": "cross_attention",
+      "proj_dim": 256,
+      "cross_attn_heads": 8,
+      "head_dropout": 0.2912726728878613,
+      "batch_size": 16,
+      "weight_decay": 0.0006109683510122496
+    },
+    "best_user_attrs": {
+      "best_epoch": 8,
+      "train_elapsed_sec": 350.31,
+      "val_accuracy": 0.807292,
+      "val_auc_roc": 0.877265,
+      "val_precision": 0.802083,
+      "val_recall": 0.810526
+    },
+    "n_total_trials": 16,
+    "n_complete": 7,
+    "n_pruned": 8
+  },
+  "stage3b_multimodal_bilstm": {
+    "stage_name": "stage3b_multimodal_bilstm",
+    "mode": "multimodal_bilstm",
+    "best_trial_number": 9,
+    "best_val_f1": 0.821782,
+    "best_params": {
+      "fusion_type": "cross_attention",
+      "proj_dim": 256,
+      "cross_attn_heads": 4,
+      "head_dropout": 0.2358782737814905,
+      "batch_size": 32,
+      "weight_decay": 0.00327242966059094
+    },
+    "best_user_attrs": {
+      "best_epoch": 4,
+      "train_elapsed_sec": 178.92,
+      "val_accuracy": 0.8125,
+      "val_auc_roc": 0.884699,
+      "val_precision": 0.775701,
+      "val_recall": 0.873684
+    },
+    "n_total_trials": 15,
+    "n_complete": 9,
+    "n_pruned": 6
   }
 }
